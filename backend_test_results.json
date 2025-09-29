@@ -1,0 +1,90 @@
+{
+  "timestamp": "2025-09-25T01:25:33.193358",
+  "success": true,
+  "results": [
+    {
+      "test": "Basic API Connectivity",
+      "success": true,
+      "details": "Response: {'message': 'EcoWise Vitamins Landing Page API'}",
+      "timestamp": "2025-09-25T01:25:30.943653"
+    },
+    {
+      "test": "Analytics Tracking - page_view",
+      "success": true,
+      "details": "Event ID: 842b4c5e-ce25-4be5-b57f-0c0550f0a134",
+      "timestamp": "2025-09-25T01:25:30.957875"
+    },
+    {
+      "test": "Analytics Tracking - affiliate_click",
+      "success": true,
+      "details": "Event ID: abefea56-dde9-49ba-ad17-afb8cc9f67c1",
+      "timestamp": "2025-09-25T01:25:31.007372"
+    },
+    {
+      "test": "Analytics Tracking - copy_link",
+      "success": true,
+      "details": "Event ID: d3f7d287-9445-4582-952f-f7a4f57ba892",
+      "timestamp": "2025-09-25T01:25:31.020996"
+    },
+    {
+      "test": "Analytics Tracking - social_share",
+      "success": true,
+      "details": "Event ID: c6914cd0-98fa-4db6-b3ec-72b74107741e",
+      "timestamp": "2025-09-25T01:25:31.028834"
+    },
+    {
+      "test": "Newsletter Subscription - sarah.johnson@example.com",
+      "success": true,
+      "details": "Message: You're already subscribed to our newsletter.",
+      "timestamp": "2025-09-25T01:25:31.078118"
+    },
+    {
+      "test": "Newsletter Subscription - mike.wilson@example.com",
+      "success": true,
+      "details": "Message: You're already subscribed to our newsletter.",
+      "timestamp": "2025-09-25T01:25:31.088043"
+    },
+    {
+      "test": "Newsletter Duplicate Email Handling",
+      "success": true,
+      "details": "Message: You're already subscribed to our newsletter.",
+      "timestamp": "2025-09-25T01:25:31.100601"
+    },
+    {
+      "test": "Contact Form - Emma Davis",
+      "success": true,
+      "details": "Submission ID: 8e58336b-1856-4c79-becf-0ef9a88e55f8",
+      "timestamp": "2025-09-25T01:25:31.109008"
+    },
+    {
+      "test": "Contact Form - James Rodriguez",
+      "success": true,
+      "details": "Submission ID: 4095fbd9-ef2e-448d-88d8-0707885f6077",
+      "timestamp": "2025-09-25T01:25:31.120400"
+    },
+    {
+      "test": "Analytics Dashboard",
+      "success": true,
+      "details": "Stats: 2 page views, 2 clicks, 2 leads",
+      "timestamp": "2025-09-25T01:25:33.131029"
+    },
+    {
+      "test": "Analytics Validation - Invalid Event Type",
+      "success": true,
+      "details": "Correctly rejected invalid event type",
+      "timestamp": "2025-09-25T01:25:33.138366"
+    },
+    {
+      "test": "Newsletter Validation - Invalid Email",
+      "success": true,
+      "details": "Correctly rejected invalid email format",
+      "timestamp": "2025-09-25T01:25:33.145456"
+    },
+    {
+      "test": "Contact Validation - Missing Fields",
+      "success": true,
+      "details": "Correctly rejected incomplete contact form",
+      "timestamp": "2025-09-25T01:25:33.193188"
+    }
+  ]
+}
